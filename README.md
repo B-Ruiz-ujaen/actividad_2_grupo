@@ -1,7 +1,7 @@
 # Actividad 2: Análisis Exploratorio de Datos de Viviendas Protegidas
 
 ## 👥 Integrantes del Grupo
-- **Beatriz** B-Ruiz-ujaen (Coordinadora y creadora del repositorio base)
+- **Beatriz** B-Ruiz-ujaen (Creadora del repositorio base)
 - [Compañero 2]
 - [Compañero 3]
 - [Compañero 4]
